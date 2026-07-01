@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "cargo": "Desenvolvedor Backend Python",
+    "empresa": "TechCorp",
+    "localidade": null,
+    "modalidade": "remoto",
+    "nivel": "pleno",
+    "salario": {"min": 7000, "max": 10000},
+    "requisitos": ["Python", "PostgreSQL", "Docker", "FastAPI", "Flask"],
+    "beneficios": ["VR", "VA", "plano de saúde", "day off no aniversário"]
+  },
+  {
+    "id": 2,
+    "cargo": "Analista de Dados",
+    "empresa": "DataSolutions",
+    "localidade": "Belo Horizonte/MG",
+    "modalidade": "hibrido",
+    "nivel": "junior",
+    "salario": null,
+    "requisitos": ["SQL", "Excel avançado", "Python básico", "Power BI"],
+    "beneficios": ["vale-refeição", "plano odontológico"]
+  },
+  {
+    "id": 3,
+    "cargo": "Engenheiro de Software",
+    "empresa": "TechHub",
+    "localidade": "São Paulo - capital",
+    "modalidade": "presencial",
+    "nivel": "senior",
+    "salario": {"min": null, "max": 18000},
+    "requisitos": ["experiência com sistemas distribuídos", "Kubernetes", "AWS", "Go", "Java"],
+    "beneficios": ["plano de saúde familiar"]
+  },
+  {
+    "id": 4,
+    "cargo": "Designer UX",
+    "empresa": "BlueLab",
+    "localidade": null,
+    "modalidade": "remoto",
+    "nivel": null,
+    "salario": null,
+    "requisitos": ["portfólio em Figma", "experiência com pesquisa de usuário"],
+    "beneficios": []
+  },
+  {
+    "id": 5,
+    "cargo": "Tech Lead",
+    "empresa": null,
+    "localidade": "Curitiba",
+    "modalidade": "hibrido",
+    "nivel": null,
+    "salario": {"min": 15000, "max": 22000},
+    "requisitos": ["Node.js", "TypeScript", "React", "GraphQL", "AWS"],
+    "beneficios": ["bônus anual", "home office subsidiado", "gympass", "equipamento Apple", "30 dias de férias"]
+  },
+  {
+    "id": 6,
+    "cargo": "Estagiário de Engenharia de Dados",
+    "empresa": "TI Lopes",
+    "localidade": "Recife/PE",
+    "modalidade": "presencial",
+    "nivel": "estagio",
+    "salario": {"min": 2200, "max": 2200},
+    "requisitos": ["estudantes a partir do 4o período de Engenharia", "Ciência da Computação", "Sistemas de Informação"],
+    "beneficios": []
+  },
+  {
+    "id": 7,
+    "cargo": "Analista de Suporte",
+    "empresa": null,
+    "localidade": "Campinas/SP",
+    "modalidade": "presencial",
+    "nivel": null,
+    "salario": null,
+    "requisitos": ["atendimento ao cliente", "redes", "Windows", "Linux"],
+    "beneficios": ["VT", "seguro de vida"]
+  }
+]
